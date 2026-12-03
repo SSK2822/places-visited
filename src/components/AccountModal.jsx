@@ -34,15 +34,16 @@ export default function AccountModal({ show, onClose, user, places, canSeed, onT
   }
 
   async function handleApplyRestore() {
-    const { ratings, comments, places } = plan
+    const { ratings, comments, added, places } = plan
     if (!confirm(
       `Restore ${places} places?\n\n` +
+        (added ? `Adds ${added} new places. ` : '') +
         `Fills ${ratings} blank ratings and ${comments} blank comments. ` +
         `Nothing that already has a value will be touched.`,
     )) return
     setBusy(true)
     try {
-      const n = await applyRestore(plan.fills)
+      const n = await applyRestore(plan.fills, plan.adds)
       onToast(`Restored ${n} places ✓`)
       setPlan(null)
       onClose()
@@ -200,6 +201,12 @@ export default function AccountModal({ show, onClose, user, places, canSeed, onT
                     <b>{plan.comments}</b> comments across <b>{plan.places}</b> places
                     {' '}(database holds {plan.serverCount}).
                   </p>
+                  {plan.added > 0 && (
+                    <p>
+                      Adds <b>{plan.added}</b> new {plan.added === 1 ? 'place' : 'places'}:{' '}
+                      {plan.adds.map((a) => a.name).join(', ')}.
+                    </p>
+                  )}
                   {plan.skipped.alreadyHasValue.length > 0 && (
                     <p className="text-muted">
                       {plan.skipped.alreadyHasValue.length} left alone — already have a value.
