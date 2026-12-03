@@ -463,6 +463,94 @@
       "ac": null,
       "ykComment": "Price is right",
       "acComment": ""
+    },
+    {
+      "id": "giuseppina-s",
+      "name": "Giuseppina's",
+      "cuisine": "🍕 Pizza & Italian",
+      "city": "New York",
+      "visited": "2026-10-25",
+      "yk": 2.5,
+      "ac": null,
+      "ykComment": "",
+      "acComment": ""
+    },
+    {
+      "id": "red-onion-indian-lunch-brunch-dinner",
+      "name": "Red Onion Indian Lunch Brunch Dinner",
+      "cuisine": "🍛 Indian & Himalayan",
+      "city": "New York",
+      "visited": "2026-10-25",
+      "yk": 2,
+      "ac": null,
+      "ykComment": "",
+      "acComment": ""
+    },
+    {
+      "id": "panineria-nyc",
+      "name": "Panineria NYC",
+      "cuisine": "🍕 Pizza & Italian",
+      "city": "New York",
+      "visited": "2026-10-28",
+      "yk": 2,
+      "ac": null,
+      "ykComment": "",
+      "acComment": ""
+    },
+    {
+      "id": "madison-fare",
+      "name": "Madison fare",
+      "cuisine": "🍦 Dessert",
+      "city": "New York",
+      "visited": "2026-10-28",
+      "yk": 3,
+      "ac": null,
+      "ykComment": "I don’t typically like plain Greek but this was really good and the toppings are very nice. The chocolate knafeh was great",
+      "acComment": ""
+    },
+    {
+      "id": "nepita",
+      "name": "Nepita",
+      "cuisine": "🍦 Dessert",
+      "city": "New York",
+      "visited": "2026-10-28",
+      "yk": 2,
+      "ac": null,
+      "ykComment": "",
+      "acComment": ""
+    },
+    {
+      "id": "anjappar-indian-cuisine",
+      "name": "Anjappar Indian Cuisine",
+      "cuisine": "🍛 Indian & Himalayan",
+      "city": "New York",
+      "visited": "",
+      "yk": 2,
+      "ac": null,
+      "ykComment": "Decent biryani and kuthu parotta",
+      "acComment": ""
+    },
+    {
+      "id": "sunset-park-plaza",
+      "name": "Sunset Park Plaza",
+      "cuisine": "🌮 Mexican & Latin",
+      "city": "New York",
+      "visited": "2026-10-29",
+      "yk": 2.5,
+      "ac": null,
+      "ykComment": "The tacos are actually really good but not for 5 bucks each lol",
+      "acComment": ""
+    },
+    {
+      "id": "non-la",
+      "name": "Nón Lá",
+      "cuisine": "🍜 Thai & SE Asian",
+      "city": "New York",
+      "visited": "2026-10-30",
+      "yk": 2,
+      "ac": null,
+      "ykComment": "",
+      "acComment": ""
     }
   ]
 }
