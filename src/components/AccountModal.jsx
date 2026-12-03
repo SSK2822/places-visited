@@ -189,7 +189,9 @@ export default function AccountModal({ show, onClose, user, places, canSeed, onT
               <input
                 className="input"
                 type="file"
-                accept="application/json,.json"
+                // No `accept` filter: iOS greys out a .json file it saved as
+                // plain text (e.g. a GitHub download). The parse below rejects
+                // anything that isn't a backup.
                 ref={fileRef}
                 disabled={busy}
                 onChange={handlePickBackup}
