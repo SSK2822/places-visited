@@ -1,4 +1,5 @@
 import { firebaseConfig, EDITORS } from './firebase-config'
+import { DEFAULT_CITY } from './constants'
 
 // Cloud mode turns on as soon as firebaseConfig is filled in.
 // Firebase modules are imported lazily so the bundle stays lean
@@ -104,10 +105,29 @@ export async function planRestore(entries) {
   const current = new Map(snap.docs.map((d) => [d.id, d.data()]))
 
   const fills = []
+  const adds = []
   const skipped = { noSuchPlace: [], alreadyHasValue: [] }
 
   for (const e of entries) {
     const cur = current.get(e.id)
+    if (!cur && e.newRecord) {
+      // Absent from the database, and the file opted in to adding it. Creating
+      // a missing document can't overwrite anything, so it keeps the rule.
+      const now = Date.now()
+      const doc = {
+        name: e.name,
+        cuisine: e.newRecord.cuisine,
+        city: e.newRecord.city || DEFAULT_CITY,
+        visited: e.newRecord.visited,
+      }
+      for (const k of ['yk', 'ac']) {
+        doc[k] = e[k]
+        doc[`${k}Comment`] = e[`${k}Comment`]
+        doc[`${k}CommentAt`] = e[`${k}Comment`] ? now : null
+      }
+      adds.push({ id: e.id, name: e.name, doc })
+      continue
+    }
     if (!cur) {
       if (e.yk !== null || e.ac !== null || e.ykComment || e.acComment) skipped.noSuchPlace.push(e.id)
       continue
@@ -127,12 +147,14 @@ export async function planRestore(entries) {
     if (Object.keys(patch).length) fills.push({ id: e.id, name: e.name, patch })
     else if (blocked) skipped.alreadyHasValue.push(e.id)
   }
-  return { fills, skipped, serverCount: snap.size }
+  return { fills, adds, skipped, serverCount: snap.size }
 }
 
 // Commits a plan from planRestore. Merge writes, so fields outside the patch
 // (name, cuisine, city, the other editor's rating) are left exactly as they are.
-export async function applyRestore(fills) {
+// New places are written with `create`-only semantics: a transaction re-reads
+// each one and skips it if it has appeared since the plan was made.
+export async function applyRestore(fills, adds = []) {
   const { fs, db } = await fb()
   const CHUNK = 400 // batches cap at 500 writes
   for (let i = 0; i < fills.length; i += CHUNK) {
@@ -142,7 +164,22 @@ export async function applyRestore(fills) {
     }
     await batch.commit()
   }
-  return fills.length
+  let added = 0
+  for (let i = 0; i < adds.length; i += CHUNK) {
+    const chunk = adds.slice(i, i + CHUNK)
+    added += await fs.runTransaction(db, async (tx) => {
+      const refs = chunk.map(({ id }) => fs.doc(db, 'places', id))
+      const snaps = await Promise.all(refs.map((r) => tx.get(r)))
+      let n = 0
+      snaps.forEach((s, j) => {
+        if (s.exists()) return
+        tx.set(refs[j], chunk[j].doc)
+        n++
+      })
+      return n
+    })
+  }
+  return fills.length + added
 }
 
 // One-time import of public/places.json into Firestore (max 500 per batch).

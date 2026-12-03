@@ -157,6 +157,11 @@ export can't undo newer edits, and running the same restore twice does nothing
 the second time. It reads both the current schema and the pre-Firestore exports
 (whose shared `notes` field is attributed to Yash's comment).
 
+A file can also *add* places the database doesn't have yet, by setting
+`"addMissing": true` at its top level (entries need a `cuisine`). Ordinary
+backups never set it, so restoring an old snapshot can't resurrect a deleted
+place. `backups/2026-12-03-beli-additions.json` is one such file.
+
 That is deliberately the opposite of **Import places from places.json**, which
 writes whole documents from a seed file with no ratings in it. The import is for
 a first-time, empty database only; it re-checks the server and refuses if the
