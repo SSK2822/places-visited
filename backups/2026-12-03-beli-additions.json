@@ -1,5 +1,5 @@
 {
-  "note": "Yash's Beli rankings, Oct–Nov 2026, as yk scores (Beli 0-4 -> -1, 4-6 -> 0.5, 6-7 -> 1.25, 7-8.5 -> 2, 8.5-9.4 -> 2.5, 9.4-10 -> 3). Load it via Account -> Restore from a backup.",
+  "note": "Yash's Beli rankings, Oct–Dec 2026, as yk scores (Beli 0-4 -> -1, 4-6 -> 0.5, 6-7 -> 1.25, 7-8.5 -> 2, 8.5-9.4 -> 2.5, 9.4-10 -> 3). Load it via Account -> Restore from a backup.",
   "addMissing": true,
   "places": [
     {
@@ -330,6 +330,138 @@
       "yk": 2,
       "ac": null,
       "ykComment": "",
+      "acComment": ""
+    },
+    {
+      "id": "jonny-s-pizza",
+      "name": "Jonny's Pizza",
+      "cuisine": "🍕 Pizza & Italian",
+      "city": "New York",
+      "visited": "2026-10-31",
+      "yk": 2.5,
+      "ac": null,
+      "ykComment": "",
+      "acComment": ""
+    },
+    {
+      "id": "yemenat",
+      "name": "Yemenat",
+      "cuisine": "🥙 Mediterranean & Middle Eastern",
+      "city": "New York",
+      "visited": "2026-10-31",
+      "yk": 3,
+      "ac": null,
+      "ykComment": "",
+      "acComment": ""
+    },
+    {
+      "id": "ends-meat",
+      "name": "Ends Meat",
+      "cuisine": "🍔 American",
+      "city": "New York",
+      "visited": "2026-10-31",
+      "yk": 2,
+      "ac": null,
+      "ykComment": "",
+      "acComment": ""
+    },
+    {
+      "id": "softville",
+      "name": "Softville",
+      "cuisine": "🍦 Dessert",
+      "city": "New York",
+      "visited": "2026-11-01",
+      "yk": 3,
+      "ac": null,
+      "ykComment": "",
+      "acComment": ""
+    },
+    {
+      "id": "cafe-himalaya",
+      "name": "Cafe Himalaya",
+      "cuisine": "🍛 Indian & Himalayan",
+      "city": "New York",
+      "visited": "2026-11-07",
+      "yk": 2,
+      "ac": null,
+      "ykComment": "Just the two dishes lol chilli chicken and sha momo... satisfactory",
+      "acComment": ""
+    },
+    {
+      "id": "din-tai-fung",
+      "name": "Din Tai Fung 鼎泰豐",
+      "cuisine": "🥢 Chinese & Taiwanese",
+      "city": "New York",
+      "visited": "2026-11-10",
+      "yk": 2.5,
+      "ac": null,
+      "ykComment": "Forgot to take pic of chocolate soup dumplings but they were the best lol overall. Favorite dishes: Chocolate dumplings, Salted cream black tea, Pork xiao long bao",
+      "acComment": ""
+    },
+    {
+      "id": "top-thai-55-carmine",
+      "name": "Top Thai 55 Carmine",
+      "cuisine": "🍜 Thai & SE Asian",
+      "city": "New York",
+      "visited": "2026-11-10",
+      "yk": 2,
+      "ac": null,
+      "ykComment": "",
+      "acComment": ""
+    },
+    {
+      "id": "meadow-lane",
+      "name": "Meadow Lane",
+      "cuisine": "🍔 American",
+      "city": "New York",
+      "visited": "",
+      "yk": 1.25,
+      "ac": null,
+      "ykComment": "",
+      "acComment": ""
+    },
+    {
+      "id": "nimbooda",
+      "name": "Nimbooda",
+      "cuisine": "🍛 Indian & Himalayan",
+      "city": "New York",
+      "visited": "2026-11-30",
+      "yk": 2,
+      "ac": null,
+      "ykComment": "",
+      "acComment": ""
+    },
+    {
+      "id": "tom-and-jerry-s",
+      "name": "Tom and Jerry's",
+      "cuisine": "🍸 Bars",
+      "city": "New York",
+      "visited": "2026-11-30",
+      "yk": 2,
+      "ac": null,
+      "ykComment": "",
+      "acComment": ""
+    },
+    {
+      "id": "ess-a-bagel",
+      "name": "Ess-a-Bagel",
+      "cuisine": "🥐 Bakery",
+      "city": "New York",
+      "visited": "2026-12-01",
+      "yk": 1.25,
+      "ac": null,
+      "ykComment": "",
+      "acComment": ""
+    },
+    {
+      "id": "dongbei-restaurant-bar",
+      "name": "DONGBEI Restaurant & Bar 东北餐厅&酒吧",
+      "cuisine": "🥢 Chinese & Taiwanese",
+      "city": "New York",
+      "visited": "",
+      "yk": 2,
+      "ac": null,
+      "ykComment": "Price is right",
       "acComment": ""
     }
   ]
