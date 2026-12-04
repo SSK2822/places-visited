@@ -1,7 +1,7 @@
 {
-  "takenAt": "2026-12-03T08:44:48.270Z",
-  "count": 366,
-  "rated": 366,
+  "takenAt": "2026-12-04T15:42:20.924Z",
+  "count": 413,
+  "rated": 413,
   "places": [
     {
       "ac": -1,
@@ -197,6 +197,19 @@
       "ykCommentAt": null
     },
     {
+      "ac": 2,
+      "acComment": "",
+      "acCommentAt": null,
+      "city": "New York",
+      "cuisine": "🍛 Indian & Himalayan",
+      "id": "anjappar-indian-cuisine",
+      "name": "Anjappar Indian Cuisine",
+      "visited": "",
+      "yk": 2,
+      "ykComment": "Decent biryani and kuthu parotta",
+      "ykCommentAt": 1796315113787
+    },
+    {
       "ac": 1.5,
       "acComment": "Why does Yash like the tomato bagel?",
       "acCommentAt": 1784428501030,
@@ -360,6 +373,32 @@
       "ykCommentAt": null
     },
     {
+      "ac": null,
+      "acComment": "",
+      "acCommentAt": null,
+      "city": "New York",
+      "cuisine": "🍸 Bars",
+      "id": "banshee",
+      "name": "Banshee",
+      "visited": "2026-10-22",
+      "yk": 3,
+      "ykComment": "A generous pour of Guinness, ayeeee hahaha",
+      "ykCommentAt": 1796315113787
+    },
+    {
+      "ac": null,
+      "acComment": "",
+      "acCommentAt": null,
+      "city": "New York",
+      "cuisine": "🍸 Bars",
+      "id": "bar-belly",
+      "name": "Bar Belly",
+      "visited": "2026-10-22",
+      "yk": 3,
+      "ykComment": "",
+      "ykCommentAt": null
+    },
+    {
       "ac": 2,
       "acComment": "",
       "acCommentAt": null,
@@ -368,8 +407,8 @@
       "id": "bar-snack",
       "name": "Bar Snack",
       "visited": "2026-10-10",
-      "yk": null,
-      "ykComment": "",
+      "yk": 3,
+      "ykComment": "Good spot all things considered. However, not as innovative as I thought.",
       "ykCommentAt": null
     },
     {
@@ -720,6 +759,19 @@
       "ykCommentAt": null
     },
     {
+      "ac": null,
+      "acComment": "",
+      "acCommentAt": null,
+      "city": "Fort Lee",
+      "cuisine": "🍱 Korean & Japanese",
+      "id": "busan-gukbap",
+      "name": "Busan Gukbap (부산국밥)",
+      "visited": "",
+      "yk": 2.5,
+      "ykComment": "Really good, the chicken dish was so nice really loved the flavour",
+      "ykCommentAt": 1796315113787
+    },
+    {
       "ac": 1.75,
       "acComment": "",
       "acCommentAt": null,
@@ -744,6 +796,19 @@
       "yk": 2.25,
       "ykComment": "",
       "ykCommentAt": null
+    },
+    {
+      "ac": null,
+      "acComment": "",
+      "acCommentAt": null,
+      "city": "New York",
+      "cuisine": "🍛 Indian & Himalayan",
+      "id": "cafe-himalaya",
+      "name": "Cafe Himalaya",
+      "visited": "2026-11-07",
+      "yk": 2,
+      "ykComment": "Just the two dishes lol chilli chicken and sha momo... satisfactory",
+      "ykCommentAt": 1796315113787
     },
     {
       "ac": 1.75,
@@ -819,6 +884,19 @@
       "name": "Casa Della Mozzarella",
       "visited": "2026-09-12",
       "yk": 2.5,
+      "ykComment": "",
+      "ykCommentAt": null
+    },
+    {
+      "ac": null,
+      "acComment": "",
+      "acCommentAt": null,
+      "city": "New York",
+      "cuisine": "🍔 American",
+      "id": "catamount-restaurant",
+      "name": "Catamount Restaurant",
+      "visited": "2026-10-20",
+      "yk": 1.25,
       "ykComment": "",
       "ykCommentAt": null
     },
@@ -1078,6 +1156,19 @@
       "ykCommentAt": null
     },
     {
+      "ac": null,
+      "acComment": "",
+      "acCommentAt": null,
+      "city": "New York",
+      "cuisine": "🍸 Bars",
+      "id": "dana-s-place",
+      "name": "Dana's Place",
+      "visited": "2026-10-20",
+      "yk": 2,
+      "ykComment": "Roxy is a great bartender and amazing pool table there",
+      "ykCommentAt": 1796315113787
+    },
+    {
       "ac": 1.25,
       "acComment": "Happy that I didn’t get chili momos",
       "acCommentAt": 1784428609599,
@@ -1126,6 +1217,19 @@
       "yk": -0.75,
       "ykComment": "overhyped",
       "ykCommentAt": 1785159919997
+    },
+    {
+      "ac": null,
+      "acComment": "",
+      "acCommentAt": null,
+      "city": "New York",
+      "cuisine": "🥢 Chinese & Taiwanese",
+      "id": "din-tai-fung",
+      "name": "Din Tai Fung 鼎泰豐",
+      "visited": "2026-11-10",
+      "yk": 2.5,
+      "ykComment": "Forgot to take pic of chocolate soup dumplings but they were the best lol overall. Favorite dishes: Chocolate dumplings, Salted cream black tea, Pork xiao long bao",
+      "ykCommentAt": 1796315113787
     },
     {
       "ac": 2.25,
@@ -1179,6 +1283,19 @@
       "ykCommentAt": null
     },
     {
+      "ac": null,
+      "acComment": "",
+      "acCommentAt": null,
+      "city": "New York",
+      "cuisine": "🥢 Chinese & Taiwanese",
+      "id": "dongbei-restaurant-bar",
+      "name": "DONGBEI Restaurant & Bar 东北餐厅&酒吧",
+      "visited": "",
+      "yk": 2,
+      "ykComment": "Price is right",
+      "ykCommentAt": 1796315113787
+    },
+    {
       "ac": 1.75,
       "acComment": "",
       "acCommentAt": null,
@@ -1215,6 +1332,19 @@
       "yk": 0.75,
       "ykComment": "pooolllll",
       "ykCommentAt": 1785159962803
+    },
+    {
+      "ac": null,
+      "acComment": "",
+      "acCommentAt": null,
+      "city": "New York",
+      "cuisine": "🍱 Korean & Japanese",
+      "id": "dubuhaus",
+      "name": "DubuHaus",
+      "visited": "2026-10-20",
+      "yk": 2,
+      "ykComment": "",
+      "ykCommentAt": null
     },
     {
       "ac": 2,
@@ -1307,6 +1437,19 @@
       "ykCommentAt": null
     },
     {
+      "ac": null,
+      "acComment": "",
+      "acCommentAt": null,
+      "city": "New York",
+      "cuisine": "🍔 American",
+      "id": "ends-meat",
+      "name": "Ends Meat",
+      "visited": "2026-10-31",
+      "yk": 2,
+      "ykComment": "",
+      "ykCommentAt": null
+    },
+    {
       "ac": 1.25,
       "acComment": "",
       "acCommentAt": null,
@@ -1314,6 +1457,19 @@
       "cuisine": "🍽️ Other",
       "id": "equal-measure",
       "name": "Equal Measure",
+      "yk": 1.25,
+      "ykComment": "",
+      "ykCommentAt": null
+    },
+    {
+      "ac": null,
+      "acComment": "",
+      "acCommentAt": null,
+      "city": "New York",
+      "cuisine": "🥐 Bakery",
+      "id": "ess-a-bagel",
+      "name": "Ess-a-Bagel",
+      "visited": "2026-12-01",
       "yk": 1.25,
       "ykComment": "",
       "ykCommentAt": null
@@ -1328,6 +1484,19 @@
       "name": "Farm.One",
       "visited": "2026-08-09",
       "yk": 2.5,
+      "ykComment": "",
+      "ykCommentAt": null
+    },
+    {
+      "ac": null,
+      "acComment": "",
+      "acCommentAt": null,
+      "city": "New York",
+      "cuisine": "🍛 Indian & Himalayan",
+      "id": "fatima-s-grill",
+      "name": "Fatima's Grill",
+      "visited": "2026-11-20",
+      "yk": 0.5,
       "ykComment": "",
       "ykCommentAt": null
     },
@@ -1589,6 +1758,19 @@
       "ykCommentAt": null
     },
     {
+      "ac": null,
+      "acComment": "",
+      "acCommentAt": null,
+      "city": "New York",
+      "cuisine": "🍕 Pizza & Italian",
+      "id": "giuseppina-s",
+      "name": "Giuseppina's",
+      "visited": "2026-10-25",
+      "yk": 2.5,
+      "ykComment": "",
+      "ykCommentAt": null
+    },
+    {
       "ac": 1.5,
       "acComment": "",
       "acCommentAt": null,
@@ -1764,6 +1946,19 @@
       "yk": 1.25,
       "ykComment": "",
       "ykCommentAt": null
+    },
+    {
+      "ac": null,
+      "acComment": "",
+      "acCommentAt": null,
+      "city": "New York",
+      "cuisine": "🥢 Chinese & Taiwanese",
+      "id": "hong-kong-cafe",
+      "name": "Hong Kong Cafe",
+      "visited": "2026-11-20",
+      "yk": 1.25,
+      "ykComment": "Decent lunch special",
+      "ykCommentAt": 1796315113787
     },
     {
       "ac": 1,
@@ -1945,6 +2140,19 @@
       "ykCommentAt": null
     },
     {
+      "ac": null,
+      "acComment": "",
+      "acCommentAt": null,
+      "city": "New York",
+      "cuisine": "🍕 Pizza & Italian",
+      "id": "jonny-s-pizza",
+      "name": "Jonny's Pizza",
+      "visited": "2026-10-31",
+      "yk": 2.5,
+      "ykComment": "",
+      "ykCommentAt": null
+    },
+    {
       "ac": 1.25,
       "acComment": "",
       "acCommentAt": null,
@@ -2005,6 +2213,19 @@
       "name": "Katana Kitten",
       "visited": "2026-07-27",
       "yk": 2.5,
+      "ykComment": "",
+      "ykCommentAt": null
+    },
+    {
+      "ac": null,
+      "acComment": "",
+      "acCommentAt": null,
+      "city": "New York",
+      "cuisine": "🍸 Bars",
+      "id": "keegan-ales",
+      "name": "Keegan Ales",
+      "visited": "2026-10-20",
+      "yk": 0.5,
       "ykComment": "",
       "ykCommentAt": null
     },
@@ -2238,6 +2459,19 @@
       "ykCommentAt": null
     },
     {
+      "ac": null,
+      "acComment": "",
+      "acCommentAt": null,
+      "city": "New York",
+      "cuisine": "🍽️ Other",
+      "id": "le-relais-de-venise-l-entrecote",
+      "name": "Le Relais de Venise L'Entrecôte",
+      "visited": "2026-11-05",
+      "yk": 2,
+      "ykComment": "",
+      "ykCommentAt": null
+    },
+    {
       "ac": 0.75,
       "acComment": "Lemongrass was not good but crab Rangoon was (?)",
       "acCommentAt": 1784227407186,
@@ -2339,6 +2573,19 @@
       "ykCommentAt": null
     },
     {
+      "ac": null,
+      "acComment": "",
+      "acCommentAt": null,
+      "city": "New York",
+      "cuisine": "🍕 Pizza & Italian",
+      "id": "lucali",
+      "name": "Lucali",
+      "visited": "2026-11-20",
+      "yk": 2,
+      "ykComment": "Solid if there is no wait time otherwise not sure at least not in cold lol. Very unorganised management, might have just been a bad day lol",
+      "ykCommentAt": 1796315113787
+    },
+    {
       "ac": 2,
       "acComment": "",
       "acCommentAt": null,
@@ -2388,6 +2635,19 @@
       "yk": 0.25,
       "ykComment": "For the salad",
       "ykCommentAt": 1788120285454
+    },
+    {
+      "ac": null,
+      "acComment": "",
+      "acCommentAt": null,
+      "city": "New York",
+      "cuisine": "🍦 Dessert",
+      "id": "madison-fare",
+      "name": "Madison fare",
+      "visited": "2026-10-28",
+      "yk": 3,
+      "ykComment": "I don’t typically like plain Greek but this was really good and the toppings are very nice. The chocolate knafeh was great",
+      "ykCommentAt": 1796315113787
     },
     {
       "ac": 2,
@@ -2450,6 +2710,19 @@
       "name": "Malu Bakery",
       "visited": "2026-09-16",
       "yk": 1.75,
+      "ykComment": "",
+      "ykCommentAt": null
+    },
+    {
+      "ac": null,
+      "acComment": "",
+      "acCommentAt": null,
+      "city": "New York",
+      "cuisine": "🌮 Mexican & Latin",
+      "id": "mama-lupita-s-bistro",
+      "name": "Mama Lupita's Bistro",
+      "visited": "2026-11-11",
+      "yk": 2,
       "ykComment": "",
       "ykCommentAt": null
     },
@@ -2570,6 +2843,19 @@
       "ykCommentAt": 1785160628562
     },
     {
+      "ac": null,
+      "acComment": "",
+      "acCommentAt": null,
+      "city": "New York",
+      "cuisine": "🍔 American",
+      "id": "meadow-lane",
+      "name": "Meadow Lane",
+      "visited": "",
+      "yk": 1.25,
+      "ykComment": "",
+      "ykCommentAt": null
+    },
+    {
       "ac": 1.25,
       "acComment": "",
       "acCommentAt": null,
@@ -2672,6 +2958,19 @@
       "ykCommentAt": null
     },
     {
+      "ac": null,
+      "acComment": "",
+      "acCommentAt": null,
+      "city": "New York",
+      "cuisine": "🍸 Bars",
+      "id": "monkey-thief",
+      "name": "Monkey Thief",
+      "visited": "2026-11-20",
+      "yk": 2,
+      "ykComment": "",
+      "ykCommentAt": null
+    },
+    {
       "ac": 1.75,
       "acComment": "",
       "acCommentAt": null,
@@ -2708,6 +3007,19 @@
       "yk": 2.25,
       "ykComment": "",
       "ykCommentAt": null
+    },
+    {
+      "ac": null,
+      "acComment": "",
+      "acCommentAt": null,
+      "city": "New York",
+      "cuisine": "🍦 Dessert",
+      "id": "myka-truck",
+      "name": "Myka Truck",
+      "visited": "",
+      "yk": 2,
+      "ykComment": "The truck is actually a solid option with not a very big line.",
+      "ykCommentAt": 1796315113787
     },
     {
       "ac": 2,
@@ -2810,6 +3122,19 @@
       "ykCommentAt": null
     },
     {
+      "ac": null,
+      "acComment": "",
+      "acCommentAt": null,
+      "city": "New York",
+      "cuisine": "🍦 Dessert",
+      "id": "nepita",
+      "name": "Nepita",
+      "visited": "2026-10-28",
+      "yk": 2,
+      "ykComment": "",
+      "ykCommentAt": null
+    },
+    {
       "ac": 2,
       "acComment": "dark chocolate mousse yum yum",
       "acCommentAt": 1788831927784,
@@ -2861,6 +3186,19 @@
       "ykCommentAt": null
     },
     {
+      "ac": null,
+      "acComment": "",
+      "acCommentAt": null,
+      "city": "New York",
+      "cuisine": "🍛 Indian & Himalayan",
+      "id": "nimbooda",
+      "name": "Nimbooda",
+      "visited": "2026-11-30",
+      "yk": 2,
+      "ykComment": "",
+      "ykCommentAt": null
+    },
+    {
       "ac": 1,
       "acComment": "",
       "acCommentAt": null,
@@ -2899,6 +3237,19 @@
       "ykCommentAt": null
     },
     {
+      "ac": null,
+      "acComment": "",
+      "acCommentAt": null,
+      "city": "New York",
+      "cuisine": "🍜 Thai & SE Asian",
+      "id": "non-la",
+      "name": "Nón Lá",
+      "visited": "2026-10-30",
+      "yk": 2,
+      "ykComment": "",
+      "ykCommentAt": null
+    },
+    {
       "ac": 1,
       "acComment": "Ehhhh",
       "acCommentAt": 1786241201774,
@@ -2920,6 +3271,19 @@
       "id": "nyonya",
       "name": "Nyonya",
       "yk": 1.5,
+      "ykComment": "",
+      "ykCommentAt": null
+    },
+    {
+      "ac": null,
+      "acComment": "",
+      "acCommentAt": null,
+      "city": "New York",
+      "cuisine": "🍕 Pizza & Italian",
+      "id": "oakley-s-wood-fired-pizza-grill",
+      "name": "Oakley's Wood-Fired Pizza & Grill",
+      "visited": "2026-10-20",
+      "yk": 0.5,
       "ykComment": "",
       "ykCommentAt": null
     },
@@ -2984,6 +3348,32 @@
       "name": "Oneg Bakery",
       "visited": "2026-07-27",
       "yk": 2.5,
+      "ykComment": "",
+      "ykCommentAt": null
+    },
+    {
+      "ac": null,
+      "acComment": "",
+      "acCommentAt": null,
+      "city": "New York",
+      "cuisine": "🍛 Indian & Himalayan",
+      "id": "pangat",
+      "name": "Pangat",
+      "visited": "2026-11-02",
+      "yk": 3,
+      "ykComment": "",
+      "ykCommentAt": null
+    },
+    {
+      "ac": null,
+      "acComment": "",
+      "acCommentAt": null,
+      "city": "New York",
+      "cuisine": "🍕 Pizza & Italian",
+      "id": "panineria-nyc",
+      "name": "Panineria NYC",
+      "visited": "2026-10-28",
+      "yk": 2,
       "ykComment": "",
       "ykCommentAt": null
     },
@@ -3303,6 +3693,19 @@
       "name": "Red Lobster",
       "visited": "2026-07-27",
       "yk": 0.75,
+      "ykComment": "",
+      "ykCommentAt": null
+    },
+    {
+      "ac": null,
+      "acComment": "",
+      "acCommentAt": null,
+      "city": "New York",
+      "cuisine": "🍛 Indian & Himalayan",
+      "id": "red-onion-indian-lunch-brunch-dinner",
+      "name": "Red Onion Indian Lunch Brunch Dinner",
+      "visited": "2026-10-25",
+      "yk": 2,
       "ykComment": "",
       "ykCommentAt": null
     },
@@ -3679,6 +4082,19 @@
       "ykCommentAt": null
     },
     {
+      "ac": null,
+      "acComment": "",
+      "acCommentAt": null,
+      "city": "New York",
+      "cuisine": "🍜 Thai & SE Asian",
+      "id": "skyice-thai-food-ice-cream",
+      "name": "SkyIce Thai Food & Ice Cream",
+      "visited": "2026-11-08",
+      "yk": 2,
+      "ykComment": "",
+      "ykCommentAt": null
+    },
+    {
       "ac": 1.75,
       "acComment": "",
       "acCommentAt": null,
@@ -3690,6 +4106,19 @@
       "yk": 2.25,
       "ykComment": "",
       "ykCommentAt": null
+    },
+    {
+      "ac": null,
+      "acComment": "",
+      "acCommentAt": null,
+      "city": "New York",
+      "cuisine": "🍔 American",
+      "id": "slimak-cafe",
+      "name": "SLIMAK CAFE",
+      "visited": "2026-11-03",
+      "yk": 2.5,
+      "ykComment": "Nov'26: the pancakes were great, and the cheddar jalapeño biscuit is something I can crave lol.",
+      "ykCommentAt": 1796315113787
     },
     {
       "ac": 1.5,
@@ -3713,6 +4142,32 @@
       "id": "smoothie-quincy-market",
       "name": "Smoothie Quincy Market",
       "yk": 0.75,
+      "ykComment": "",
+      "ykCommentAt": null
+    },
+    {
+      "ac": null,
+      "acComment": "",
+      "acCommentAt": null,
+      "city": "New York",
+      "cuisine": "🍦 Dessert",
+      "id": "sofreh-cafe",
+      "name": "Sofreh Cafe",
+      "visited": "",
+      "yk": 3,
+      "ykComment": "",
+      "ykCommentAt": null
+    },
+    {
+      "ac": null,
+      "acComment": "",
+      "acCommentAt": null,
+      "city": "New York",
+      "cuisine": "🍦 Dessert",
+      "id": "softville",
+      "name": "Softville",
+      "visited": "2026-11-01",
+      "yk": 3,
       "ykComment": "",
       "ykCommentAt": null
     },
@@ -3883,6 +4338,19 @@
       "ykCommentAt": null
     },
     {
+      "ac": null,
+      "acComment": "",
+      "acCommentAt": null,
+      "city": "New York",
+      "cuisine": "🌮 Mexican & Latin",
+      "id": "sunset-park-plaza",
+      "name": "Sunset Park Plaza",
+      "visited": "2026-10-29",
+      "yk": 2.5,
+      "ykComment": "The tacos are actually really good but not for 5 bucks each lol",
+      "ykCommentAt": 1796315113787
+    },
+    {
       "ac": 1.5,
       "acComment": "",
       "acCommentAt": null,
@@ -3957,6 +4425,19 @@
       "name": "Tacos El Bronco",
       "visited": "2026-07-27",
       "yk": 2.25,
+      "ykComment": "",
+      "ykCommentAt": null
+    },
+    {
+      "ac": null,
+      "acComment": "",
+      "acCommentAt": null,
+      "city": "New York",
+      "cuisine": "🌮 Mexican & Latin",
+      "id": "tacos-matamoros",
+      "name": "Tacos Matamoros",
+      "visited": "2026-11-20",
+      "yk": 2.5,
       "ykComment": "",
       "ykCommentAt": null
     },
@@ -4101,6 +4582,19 @@
       "ykCommentAt": null
     },
     {
+      "ac": null,
+      "acComment": "",
+      "acCommentAt": null,
+      "city": "New York",
+      "cuisine": "🥢 Chinese & Taiwanese",
+      "id": "the-best-sichuan",
+      "name": "The Best Sichuan",
+      "visited": "2026-10-20",
+      "yk": 2,
+      "ykComment": "",
+      "ykCommentAt": null
+    },
+    {
       "ac": 1.5,
       "acComment": "Fact: Yash hates root beer floats",
       "acCommentAt": 1791400439592,
@@ -4112,6 +4606,19 @@
       "yk": 1.75,
       "ykComment": "",
       "ykCommentAt": null
+    },
+    {
+      "ac": null,
+      "acComment": "",
+      "acCommentAt": null,
+      "city": "New York",
+      "cuisine": "🥐 Bakery",
+      "id": "the-cookie-odyssey",
+      "name": "The Cookie Odyssey",
+      "visited": "2026-10-13",
+      "yk": 2,
+      "ykComment": "No froyo today, but the vanilla ice cream with lots of toppings was a good backup. The cookies were just average.",
+      "ykCommentAt": 1796315113787
     },
     {
       "ac": 1.5,
@@ -4218,6 +4725,19 @@
       "ykCommentAt": null
     },
     {
+      "ac": null,
+      "acComment": "",
+      "acCommentAt": null,
+      "city": "New York",
+      "cuisine": "🍸 Bars",
+      "id": "the-ragtrader-bo-peep-cocktail-and-highball-store",
+      "name": "The Ragtrader & Bo Peep Cocktail and Highball Store",
+      "visited": "2026-11-20",
+      "yk": 2.5,
+      "ykComment": "",
+      "ykCommentAt": null
+    },
+    {
       "ac": 1,
       "acComment": "",
       "acCommentAt": null,
@@ -4265,8 +4785,8 @@
       "id": "tin-cup-cafe",
       "name": "Tin cup cafe",
       "visited": "2026-10-10",
-      "yk": null,
-      "ykComment": "",
+      "yk": 2,
+      "ykComment": "Slow service for food. However, it’s pretty good for cafe standards. Portion size is appropriate.",
       "ykCommentAt": null
     },
     {
@@ -4281,6 +4801,32 @@
       "yk": 2.5,
       "ykComment": "Hsu fucked up hahaha",
       "ykCommentAt": 1789332959121
+    },
+    {
+      "ac": null,
+      "acComment": "",
+      "acCommentAt": null,
+      "city": "New York",
+      "cuisine": "🍸 Bars",
+      "id": "tom-and-jerry-s",
+      "name": "Tom and Jerry's",
+      "visited": "2026-11-30",
+      "yk": 2,
+      "ykComment": "",
+      "ykCommentAt": null
+    },
+    {
+      "ac": null,
+      "acComment": "",
+      "acCommentAt": null,
+      "city": "New York",
+      "cuisine": "🍜 Thai & SE Asian",
+      "id": "top-thai-55-carmine",
+      "name": "Top Thai 55 Carmine",
+      "visited": "2026-11-10",
+      "yk": 2,
+      "ykComment": "",
+      "ykCommentAt": null
     },
     {
       "ac": 1,
@@ -4304,7 +4850,7 @@
       "id": "twilight-lounge",
       "name": "Twilight Lounge 朝暮",
       "visited": "2026-10-10",
-      "yk": null,
+      "yk": 2.5,
       "ykComment": "",
       "ykCommentAt": null
     },
@@ -4317,7 +4863,7 @@
       "id": "twin-star-orchards",
       "name": "Twin Star Orchards",
       "visited": "2026-10-17",
-      "yk": null,
+      "yk": 2,
       "ykComment": "",
       "ykCommentAt": null
     },
@@ -4331,6 +4877,19 @@
       "name": "Two Boots Pizzeria",
       "visited": "2026-07-27",
       "yk": -0.5,
+      "ykComment": "",
+      "ykCommentAt": null
+    },
+    {
+      "ac": null,
+      "acComment": "",
+      "acCommentAt": null,
+      "city": "New York",
+      "cuisine": "🍔 American",
+      "id": "two8two",
+      "name": "Two8two",
+      "visited": "2026-12-03",
+      "yk": 2,
       "ykComment": "",
       "ykCommentAt": null
     },
@@ -4433,7 +4992,7 @@
       "id": "verse",
       "name": "Verse",
       "visited": "2026-10-17",
-      "yk": null,
+      "yk": 1.25,
       "ykComment": "",
       "ykCommentAt": null
     },
@@ -4500,6 +5059,32 @@
       "yk": 2,
       "ykComment": "fire popcorn chick",
       "ykCommentAt": 1785161419667
+    },
+    {
+      "ac": 1.5,
+      "acComment": "",
+      "acCommentAt": null,
+      "city": "New York",
+      "cuisine": "🥐 Bakery",
+      "id": "voodoo-doughnut",
+      "name": "Voodoo Doughnut",
+      "visited": "2026-11-23",
+      "yk": 2,
+      "ykComment": "",
+      "ykCommentAt": null
+    },
+    {
+      "ac": null,
+      "acComment": "",
+      "acCommentAt": null,
+      "city": "New York",
+      "cuisine": "🍸 Bars",
+      "id": "wayside-cider",
+      "name": "Wayside Cider",
+      "visited": "2026-10-20",
+      "yk": 2,
+      "ykComment": "",
+      "ykCommentAt": null
     },
     {
       "ac": -2,
@@ -4615,6 +5200,19 @@
       "ykCommentAt": null
     },
     {
+      "ac": 2.25,
+      "acComment": "",
+      "acCommentAt": null,
+      "city": "New York",
+      "cuisine": "🥙 Mediterranean & Middle Eastern",
+      "id": "yemenat",
+      "name": "Yemenat",
+      "visited": "2026-10-31",
+      "yk": 3,
+      "ykComment": "",
+      "ykCommentAt": null
+    },
+    {
       "ac": 1.25,
       "acComment": "",
       "acCommentAt": null,
@@ -4675,6 +5273,19 @@
       "yk": 1,
       "ykComment": "",
       "ykCommentAt": null
+    },
+    {
+      "ac": 2,
+      "acComment": "",
+      "acCommentAt": null,
+      "city": "New York",
+      "cuisine": "🍸 Bars",
+      "id": "zoo-sindang-nyc",
+      "name": "Zoo Sindang NYC",
+      "visited": "2026-11-20",
+      "yk": 3,
+      "ykComment": "Favorite dishes: The sheep, The pig, The rooster",
+      "ykCommentAt": 1796315113787
     }
   ]
 }
