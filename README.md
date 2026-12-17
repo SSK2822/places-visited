@@ -168,6 +168,26 @@ a first-time, empty database only; it re-checks the server and refuses if the
 collection is not empty. If you ever see an empty ledger, **do not import** —
 reach for a restore.
 
+## Importing Beli rankings
+
+Beli has no official export, but the unofficial
+[beli-client](https://pypi.org/project/beli-client/) can export your own rankings.
+Run it on your own machine (it signs in to Beli as you), then convert:
+
+```bash
+pip install beli-client
+beli login                     # asks for your Beli email and password; the password isn't stored
+beli export                    # writes beli-export.json
+node scripts/beli-to-restore.mjs beli-export.json > beli-restore.json
+beli logout                    # deletes the saved Beli session
+```
+
+Load `beli-restore.json` with **Account → Restore from a backup**. Scores become
+Yash's rating (below 4 → −1, 4–6 → 0.5, 6–7 → 1.25, 7–8.5 → 2, 8.5–9.4 → 2.5,
+9.4–10 → 3); notes become Yash's comment. Places already in
+`backups/places.latest.json` are matched by name and only get blanks filled;
+the rest are added. The preview lists every new place before anything is written.
+
 ## Data format
 
 `public/places.json` uses this shape:
