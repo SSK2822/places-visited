@@ -178,7 +178,7 @@ Run it on your own machine (it signs in to Beli as you), then convert:
 pip install beli-client
 beli login                     # asks for your Beli email and password; the password isn't stored
 beli export                    # writes beli-export.json
-node scripts/beli-to-restore.mjs beli-export.json > beli-restore.json
+node scripts/beli-to-restore.mjs beli-export.json --since auto > beli-restore.json
 beli logout                    # deletes the saved Beli session
 ```
 
@@ -187,6 +187,13 @@ Yash's rating (below 4 → −1, 4–6 → 0.5, 6–7 → 1.25, 7–8.5 → 2, 8
 9.4–10 → 3); notes become Yash's comment. Places already in
 `backups/places.latest.json` are matched by name and only get blanks filled;
 the rest are added. The preview lists every new place before anything is written.
+
+`--since auto` only adds places ranked on Beli on or after the newest ranking
+that's already in the ledger, so older Beli history (trips, years before the
+ledger) stays out. `--since 2026-12-01` sets the date by hand; leave the flag off
+to consider everything. The script prints the new places it found. Run a manual
+backup first (**Actions → Backup Firestore → Run workflow**, then `git pull`) so
+the snapshot it compares against is current.
 
 ## Data format
 

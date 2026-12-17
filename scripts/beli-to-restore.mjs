@@ -1,6 +1,11 @@
 // Turn a Beli export into a restore file the app can load.
 //
-//   node scripts/beli-to-restore.mjs beli-export.json [snapshot.json] > beli-restore.json
+//   node scripts/beli-to-restore.mjs beli-export.json [snapshot.json] [--since auto|YYYY-MM-DD] > beli-restore.json
+//
+// --since limits the *new* places to ones ranked on Beli on or after a date.
+// `auto` uses the date of the newest Beli ranking already in the ledger, so
+// only places ranked since the last import are added. Places already in the
+// ledger are matched either way.
 //
 // The export comes from the unofficial beli-client (`pip install beli-client`,
 // `beli login`, `beli export`), which writes beli-export.json. Run that on your
@@ -35,9 +40,22 @@ function slugify(name, places) {
   return out
 }
 
-const [exportPath, snapshotPath = 'backups/places.latest.json'] = process.argv.slice(2)
+const args = process.argv.slice(2)
+let since = null
+const sinceAt = args.indexOf('--since')
+if (sinceAt !== -1) {
+  since = args[sinceAt + 1]
+  args.splice(sinceAt, 2)
+  if (since !== 'auto' && !/^\d{4}-\d{2}-\d{2}$/.test(since ?? '')) {
+    console.error('--since takes "auto" or a date like 2026-12-01')
+    process.exit(1)
+  }
+}
+const [exportPath, snapshotPath = 'backups/places.latest.json'] = args
 if (!exportPath) {
-  console.error('Usage: node scripts/beli-to-restore.mjs beli-export.json [snapshot.json] > out.json')
+  console.error(
+    'Usage: node scripts/beli-to-restore.mjs beli-export.json [snapshot.json] [--since auto|YYYY-MM-DD] > out.json',
+  )
   process.exit(1)
 }
 
@@ -109,11 +127,25 @@ for (const r of beli.rated) {
   if (!prev || r.score > prev.score) rows.set(r.business_id, r)
 }
 
+// When a place was ranked on Beli: the ranking date, else the last visit.
+const rankedOn = (r) => (r.ranked_at ? r.ranked_at.slice(0, 10) : r.latest_visit || '')
+const matchOf = (r) => byId.get(slugify(r.name, [])) ?? byName.get(loose(r.name))
+
+let cutoff = since
+if (since === 'auto') {
+  cutoff = [...rows.values()].filter(matchOf).map(rankedOn).filter(Boolean).sort().at(-1) ?? null
+  if (!cutoff) {
+    console.error('--since auto: no Beli ranking matches the ledger, so there is no date to start from.')
+    process.exit(1)
+  }
+}
+
 const out = []
-const counts = { added: 0, fills: 0, alreadyRated: 0 }
+const counts = { added: 0, fills: 0, alreadyRated: 0, older: 0 }
+const added = []
 const takenIds = new Set(snapshot.map((p) => p.id))
 for (const r of rows.values()) {
-  const match = byId.get(slugify(r.name, [])) ?? byName.get(loose(r.name))
+  const match = matchOf(r)
   const yk = rank(r.score)
   const note = String(r.note ?? '').trim()
   if (match) {
@@ -124,9 +156,16 @@ for (const r of rows.values()) {
     out.push({ id: match.id, name: match.name, yk, ac: null, ykComment: note, acComment: '' })
     continue
   }
+  // Same day counts as new: a place ranked that day may not be in the ledger
+  // yet, and one that is has already matched above.
+  if (cutoff && !(rankedOn(r) >= cutoff)) {
+    counts.older++
+    continue
+  }
   const id = slugify(r.name, [...takenIds].map((id) => ({ id })))
   takenIds.add(id)
   counts.added++
+  added.push(`  ${rankedOn(r) || '(no date)'}  ${r.score.toFixed(1)}  ${r.name}${r.city ? ` — ${r.city}` : ''}`)
   out.push({
     id,
     name: r.name.trim(),
@@ -153,5 +192,7 @@ process.stdout.write(
 )
 console.error(
   `${rows.size} ranked places: ${counts.added} new, ${counts.fills} existing with Yash's rating blank, ` +
-    `${counts.alreadyRated} existing already rated by Yash (left as is).`,
+    `${counts.alreadyRated} existing already rated by Yash (left as is)` +
+    (cutoff ? `, ${counts.older} ranked before ${cutoff} skipped.` : '.'),
 )
+if (added.length) console.error(`New places:\n${added.sort().join('\n')}`)
